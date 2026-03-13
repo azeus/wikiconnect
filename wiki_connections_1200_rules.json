@@ -1,0 +1,2239 @@
+[
+  {
+    "id": "article_length_56000_56500",
+    "label": "Articles with length between 56000 and 56500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 56000,
+      "max": 56500
+    }
+  },
+  {
+    "id": "creation_year_2018",
+    "label": "Articles created in the year 2018",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2018
+    }
+  },
+  {
+    "id": "lang_count_51_56",
+    "label": "Articles available in 51\u201356 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 51,
+      "max": 56
+    }
+  },
+  {
+    "id": "article_length_500_1000",
+    "label": "Articles with length between 500 and 1000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 500,
+      "max": 1000
+    }
+  },
+  {
+    "id": "image_count_12_14",
+    "label": "Articles with 12\u201314 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 12,
+      "max": 14
+    }
+  },
+  {
+    "id": "article_length_38500_39000",
+    "label": "Articles with length between 38500 and 39000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 38500,
+      "max": 39000
+    }
+  },
+  {
+    "id": "category_count_10_15",
+    "label": "Articles with 10\u201315 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 10,
+      "max": 15
+    }
+  },
+  {
+    "id": "creation_year_2009",
+    "label": "Articles created in the year 2009",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2009
+    }
+  },
+  {
+    "id": "article_length_39500_40000",
+    "label": "Articles with length between 39500 and 40000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 39500,
+      "max": 40000
+    }
+  },
+  {
+    "id": "article_length_32500_33000",
+    "label": "Articles with length between 32500 and 33000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 32500,
+      "max": 33000
+    }
+  },
+  {
+    "id": "creation_year_2014",
+    "label": "Articles created in the year 2014",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2014
+    }
+  },
+  {
+    "id": "creation_year_2015",
+    "label": "Articles created in the year 2015",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2015
+    }
+  },
+  {
+    "id": "article_length_22500_23000",
+    "label": "Articles with length between 22500 and 23000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 22500,
+      "max": 23000
+    }
+  },
+  {
+    "id": "image_count_8_10",
+    "label": "Articles with 8\u201310 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "id": "creation_year_2003",
+    "label": "Articles created in the year 2003",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2003
+    }
+  },
+  {
+    "id": "article_length_3500_4000",
+    "label": "Articles with length between 3500 and 4000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 3500,
+      "max": 4000
+    }
+  },
+  {
+    "id": "article_length_4000_4500",
+    "label": "Articles with length between 4000 and 4500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 4000,
+      "max": 4500
+    }
+  },
+  {
+    "id": "lang_count_76_81",
+    "label": "Articles available in 76\u201381 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 76,
+      "max": 81
+    }
+  },
+  {
+    "id": "lang_count_46_51",
+    "label": "Articles available in 46\u201351 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 46,
+      "max": 51
+    }
+  },
+  {
+    "id": "category_count_35_40",
+    "label": "Articles with 35\u201340 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 35,
+      "max": 40
+    }
+  },
+  {
+    "id": "lang_count_6_11",
+    "label": "Articles available in 6\u201311 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 6,
+      "max": 11
+    }
+  },
+  {
+    "id": "article_length_44500_45000",
+    "label": "Articles with length between 44500 and 45000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 44500,
+      "max": 45000
+    }
+  },
+  {
+    "id": "article_length_41000_41500",
+    "label": "Articles with length between 41000 and 41500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 41000,
+      "max": 41500
+    }
+  },
+  {
+    "id": "creation_year_2022",
+    "label": "Articles created in the year 2022",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2022
+    }
+  },
+  {
+    "id": "article_length_34000_34500",
+    "label": "Articles with length between 34000 and 34500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 34000,
+      "max": 34500
+    }
+  },
+  {
+    "id": "article_length_42500_43000",
+    "label": "Articles with length between 42500 and 43000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 42500,
+      "max": 43000
+    }
+  },
+  {
+    "id": "lang_count_61_66",
+    "label": "Articles available in 61\u201366 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 61,
+      "max": 66
+    }
+  },
+  {
+    "id": "article_length_49000_49500",
+    "label": "Articles with length between 49000 and 49500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 49000,
+      "max": 49500
+    }
+  },
+  {
+    "id": "lang_count_56_61",
+    "label": "Articles available in 56\u201361 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 56,
+      "max": 61
+    }
+  },
+  {
+    "id": "lang_count_81_86",
+    "label": "Articles available in 81\u201386 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 81,
+      "max": 86
+    }
+  },
+  {
+    "id": "article_length_2500_3000",
+    "label": "Articles with length between 2500 and 3000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 2500,
+      "max": 3000
+    }
+  },
+  {
+    "id": "article_length_2000_2500",
+    "label": "Articles with length between 2000 and 2500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 2000,
+      "max": 2500
+    }
+  },
+  {
+    "id": "pageviews_250000_500000",
+    "label": "Articles with pageviews between 250000 and 500000 in the last month",
+    "type": "pageviews",
+    "method": "pageviews",
+    "fetchFunction": "getArticlesByPageviews",
+    "parameters": {
+      "min": 250000,
+      "max": 500000
+    }
+  },
+  {
+    "id": "lang_count_66_71",
+    "label": "Articles available in 66\u201371 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 66,
+      "max": 71
+    }
+  },
+  {
+    "id": "image_count_2_4",
+    "label": "Articles with 2\u20134 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 2,
+      "max": 4
+    }
+  },
+  {
+    "id": "category_count_0_5",
+    "label": "Articles with 0\u20135 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 0,
+      "max": 5
+    }
+  },
+  {
+    "id": "article_length_37500_38000",
+    "label": "Articles with length between 37500 and 38000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 37500,
+      "max": 38000
+    }
+  },
+  {
+    "id": "article_length_31000_31500",
+    "label": "Articles with length between 31000 and 31500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 31000,
+      "max": 31500
+    }
+  },
+  {
+    "id": "title_word_count_4",
+    "label": "Articles with exactly 4 words in the title",
+    "type": "title_word_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByTitleLength",
+    "parameters": {
+      "words": 4
+    }
+  },
+  {
+    "id": "creation_year_2002",
+    "label": "Articles created in the year 2002",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2002
+    }
+  },
+  {
+    "id": "creation_year_2011",
+    "label": "Articles created in the year 2011",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2011
+    }
+  },
+  {
+    "id": "article_length_29000_29500",
+    "label": "Articles with length between 29000 and 29500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 29000,
+      "max": 29500
+    }
+  },
+  {
+    "id": "article_length_42000_42500",
+    "label": "Articles with length between 42000 and 42500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 42000,
+      "max": 42500
+    }
+  },
+  {
+    "id": "ref_count_10_20",
+    "label": "Articles with 10\u201320 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 10,
+      "max": 20
+    }
+  },
+  {
+    "id": "article_length_21000_21500",
+    "label": "Articles with length between 21000 and 21500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 21000,
+      "max": 21500
+    }
+  },
+  {
+    "id": "article_length_9500_10000",
+    "label": "Articles with length between 9500 and 10000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 9500,
+      "max": 10000
+    }
+  },
+  {
+    "id": "article_length_19500_20000",
+    "label": "Articles with length between 19500 and 20000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 19500,
+      "max": 20000
+    }
+  },
+  {
+    "id": "category_count_15_20",
+    "label": "Articles with 15\u201320 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 15,
+      "max": 20
+    }
+  },
+  {
+    "id": "image_count_14_16",
+    "label": "Articles with 14\u201316 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 14,
+      "max": 16
+    }
+  },
+  {
+    "id": "article_length_39000_39500",
+    "label": "Articles with length between 39000 and 39500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 39000,
+      "max": 39500
+    }
+  },
+  {
+    "id": "creation_year_2016",
+    "label": "Articles created in the year 2016",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2016
+    }
+  },
+  {
+    "id": "article_length_40500_41000",
+    "label": "Articles with length between 40500 and 41000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 40500,
+      "max": 41000
+    }
+  },
+  {
+    "id": "article_length_50500_51000",
+    "label": "Articles with length between 50500 and 51000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 50500,
+      "max": 51000
+    }
+  },
+  {
+    "id": "article_length_10000_10500",
+    "label": "Articles with length between 10000 and 10500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 10000,
+      "max": 10500
+    }
+  },
+  {
+    "id": "image_count_10_12",
+    "label": "Articles with 10\u201312 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 10,
+      "max": 12
+    }
+  },
+  {
+    "id": "article_length_48500_49000",
+    "label": "Articles with length between 48500 and 49000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 48500,
+      "max": 49000
+    }
+  },
+  {
+    "id": "lang_count_31_36",
+    "label": "Articles available in 31\u201336 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 31,
+      "max": 36
+    }
+  },
+  {
+    "id": "ref_count_70_80",
+    "label": "Articles with 70\u201380 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 70,
+      "max": 80
+    }
+  },
+  {
+    "id": "article_length_24000_24500",
+    "label": "Articles with length between 24000 and 24500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 24000,
+      "max": 24500
+    }
+  },
+  {
+    "id": "article_length_1000_1500",
+    "label": "Articles with length between 1000 and 1500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 1000,
+      "max": 1500
+    }
+  },
+  {
+    "id": "image_count_0_2",
+    "label": "Articles with 0\u20132 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 0,
+      "max": 2
+    }
+  },
+  {
+    "id": "article_length_26500_27000",
+    "label": "Articles with length between 26500 and 27000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 26500,
+      "max": 27000
+    }
+  },
+  {
+    "id": "article_length_37000_37500",
+    "label": "Articles with length between 37000 and 37500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 37000,
+      "max": 37500
+    }
+  },
+  {
+    "id": "article_length_57000_57500",
+    "label": "Articles with length between 57000 and 57500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 57000,
+      "max": 57500
+    }
+  },
+  {
+    "id": "article_length_48000_48500",
+    "label": "Articles with length between 48000 and 48500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 48000,
+      "max": 48500
+    }
+  },
+  {
+    "id": "article_length_43000_43500",
+    "label": "Articles with length between 43000 and 43500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 43000,
+      "max": 43500
+    }
+  },
+  {
+    "id": "article_length_59500_60000",
+    "label": "Articles with length between 59500 and 60000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 59500,
+      "max": 60000
+    }
+  },
+  {
+    "id": "image_count_4_6",
+    "label": "Articles with 4\u20136 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 4,
+      "max": 6
+    }
+  },
+  {
+    "id": "pageviews_5000_10000",
+    "label": "Articles with pageviews between 5000 and 10000 in the last month",
+    "type": "pageviews",
+    "method": "pageviews",
+    "fetchFunction": "getArticlesByPageviews",
+    "parameters": {
+      "min": 5000,
+      "max": 10000
+    }
+  },
+  {
+    "id": "ref_count_30_40",
+    "label": "Articles with 30\u201340 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 30,
+      "max": 40
+    }
+  },
+  {
+    "id": "creation_year_2019",
+    "label": "Articles created in the year 2019",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2019
+    }
+  },
+  {
+    "id": "article_length_47500_48000",
+    "label": "Articles with length between 47500 and 48000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 47500,
+      "max": 48000
+    }
+  },
+  {
+    "id": "article_length_23000_23500",
+    "label": "Articles with length between 23000 and 23500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 23000,
+      "max": 23500
+    }
+  },
+  {
+    "id": "lang_count_96_101",
+    "label": "Articles available in 96\u2013101 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 96,
+      "max": 101
+    }
+  },
+  {
+    "id": "title_word_count_5",
+    "label": "Articles with exactly 5 words in the title",
+    "type": "title_word_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByTitleLength",
+    "parameters": {
+      "words": 5
+    }
+  },
+  {
+    "id": "creation_year_2017",
+    "label": "Articles created in the year 2017",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2017
+    }
+  },
+  {
+    "id": "article_length_41500_42000",
+    "label": "Articles with length between 41500 and 42000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 41500,
+      "max": 42000
+    }
+  },
+  {
+    "id": "article_length_5000_5500",
+    "label": "Articles with length between 5000 and 5500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 5000,
+      "max": 5500
+    }
+  },
+  {
+    "id": "article_length_58000_58500",
+    "label": "Articles with length between 58000 and 58500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 58000,
+      "max": 58500
+    }
+  },
+  {
+    "id": "lang_count_21_26",
+    "label": "Articles available in 21\u201326 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 21,
+      "max": 26
+    }
+  },
+  {
+    "id": "lang_count_26_31",
+    "label": "Articles available in 26\u201331 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 26,
+      "max": 31
+    }
+  },
+  {
+    "id": "article_length_15500_16000",
+    "label": "Articles with length between 15500 and 16000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 15500,
+      "max": 16000
+    }
+  },
+  {
+    "id": "article_length_1500_2000",
+    "label": "Articles with length between 1500 and 2000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 1500,
+      "max": 2000
+    }
+  },
+  {
+    "id": "article_length_11500_12000",
+    "label": "Articles with length between 11500 and 12000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 11500,
+      "max": 12000
+    }
+  },
+  {
+    "id": "article_length_21500_22000",
+    "label": "Articles with length between 21500 and 22000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 21500,
+      "max": 22000
+    }
+  },
+  {
+    "id": "image_count_16_18",
+    "label": "Articles with 16\u201318 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 16,
+      "max": 18
+    }
+  },
+  {
+    "id": "ref_count_0_10",
+    "label": "Articles with 0\u201310 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 0,
+      "max": 10
+    }
+  },
+  {
+    "id": "article_length_57500_58000",
+    "label": "Articles with length between 57500 and 58000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 57500,
+      "max": 58000
+    }
+  },
+  {
+    "id": "creation_year_2001",
+    "label": "Articles created in the year 2001",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2001
+    }
+  },
+  {
+    "id": "article_length_11000_11500",
+    "label": "Articles with length between 11000 and 11500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 11000,
+      "max": 11500
+    }
+  },
+  {
+    "id": "article_length_54500_55000",
+    "label": "Articles with length between 54500 and 55000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 54500,
+      "max": 55000
+    }
+  },
+  {
+    "id": "article_length_46500_47000",
+    "label": "Articles with length between 46500 and 47000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 46500,
+      "max": 47000
+    }
+  },
+  {
+    "id": "article_length_33000_33500",
+    "label": "Articles with length between 33000 and 33500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 33000,
+      "max": 33500
+    }
+  },
+  {
+    "id": "article_length_35500_36000",
+    "label": "Articles with length between 35500 and 36000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 35500,
+      "max": 36000
+    }
+  },
+  {
+    "id": "article_length_52500_53000",
+    "label": "Articles with length between 52500 and 53000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 52500,
+      "max": 53000
+    }
+  },
+  {
+    "id": "creation_year_2007",
+    "label": "Articles created in the year 2007",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2007
+    }
+  },
+  {
+    "id": "category_count_30_35",
+    "label": "Articles with 30\u201335 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 30,
+      "max": 35
+    }
+  },
+  {
+    "id": "ref_count_60_70",
+    "label": "Articles with 60\u201370 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 60,
+      "max": 70
+    }
+  },
+  {
+    "id": "creation_year_2008",
+    "label": "Articles created in the year 2008",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2008
+    }
+  },
+  {
+    "id": "article_length_50000_50500",
+    "label": "Articles with length between 50000 and 50500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 50000,
+      "max": 50500
+    }
+  },
+  {
+    "id": "pageviews_100000_200000",
+    "label": "Articles with pageviews between 100000 and 200000 in the last month",
+    "type": "pageviews",
+    "method": "pageviews",
+    "fetchFunction": "getArticlesByPageviews",
+    "parameters": {
+      "min": 100000,
+      "max": 200000
+    }
+  },
+  {
+    "id": "article_length_10500_11000",
+    "label": "Articles with length between 10500 and 11000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 10500,
+      "max": 11000
+    }
+  },
+  {
+    "id": "article_length_49500_50000",
+    "label": "Articles with length between 49500 and 50000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 49500,
+      "max": 50000
+    }
+  },
+  {
+    "id": "creation_year_2010",
+    "label": "Articles created in the year 2010",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2010
+    }
+  },
+  {
+    "id": "article_length_13500_14000",
+    "label": "Articles with length between 13500 and 14000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 13500,
+      "max": 14000
+    }
+  },
+  {
+    "id": "category_count_25_30",
+    "label": "Articles with 25\u201330 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 25,
+      "max": 30
+    }
+  },
+  {
+    "id": "image_count_6_8",
+    "label": "Articles with 6\u20138 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 6,
+      "max": 8
+    }
+  },
+  {
+    "id": "article_length_6500_7000",
+    "label": "Articles with length between 6500 and 7000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 6500,
+      "max": 7000
+    }
+  },
+  {
+    "id": "article_length_27500_28000",
+    "label": "Articles with length between 27500 and 28000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 27500,
+      "max": 28000
+    }
+  },
+  {
+    "id": "article_length_7500_8000",
+    "label": "Articles with length between 7500 and 8000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 7500,
+      "max": 8000
+    }
+  },
+  {
+    "id": "article_length_46000_46500",
+    "label": "Articles with length between 46000 and 46500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 46000,
+      "max": 46500
+    }
+  },
+  {
+    "id": "article_length_9000_9500",
+    "label": "Articles with length between 9000 and 9500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 9000,
+      "max": 9500
+    }
+  },
+  {
+    "id": "category_count_5_10",
+    "label": "Articles with 5\u201310 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 5,
+      "max": 10
+    }
+  },
+  {
+    "id": "article_length_16500_17000",
+    "label": "Articles with length between 16500 and 17000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 16500,
+      "max": 17000
+    }
+  },
+  {
+    "id": "article_length_23500_24000",
+    "label": "Articles with length between 23500 and 24000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 23500,
+      "max": 24000
+    }
+  },
+  {
+    "id": "title_word_count_2",
+    "label": "Articles with exactly 2 words in the title",
+    "type": "title_word_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByTitleLength",
+    "parameters": {
+      "words": 2
+    }
+  },
+  {
+    "id": "lang_count_36_41",
+    "label": "Articles available in 36\u201341 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 36,
+      "max": 41
+    }
+  },
+  {
+    "id": "article_length_33500_34000",
+    "label": "Articles with length between 33500 and 34000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 33500,
+      "max": 34000
+    }
+  },
+  {
+    "id": "creation_year_2006",
+    "label": "Articles created in the year 2006",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2006
+    }
+  },
+  {
+    "id": "creation_year_2023",
+    "label": "Articles created in the year 2023",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2023
+    }
+  },
+  {
+    "id": "creation_year_2013",
+    "label": "Articles created in the year 2013",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2013
+    }
+  },
+  {
+    "id": "article_length_30000_30500",
+    "label": "Articles with length between 30000 and 30500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 30000,
+      "max": 30500
+    }
+  },
+  {
+    "id": "article_length_15000_15500",
+    "label": "Articles with length between 15000 and 15500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 15000,
+      "max": 15500
+    }
+  },
+  {
+    "id": "creation_year_2005",
+    "label": "Articles created in the year 2005",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2005
+    }
+  },
+  {
+    "id": "article_length_16000_16500",
+    "label": "Articles with length between 16000 and 16500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 16000,
+      "max": 16500
+    }
+  },
+  {
+    "id": "lang_count_86_91",
+    "label": "Articles available in 86\u201391 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 86,
+      "max": 91
+    }
+  },
+  {
+    "id": "article_length_40000_40500",
+    "label": "Articles with length between 40000 and 40500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 40000,
+      "max": 40500
+    }
+  },
+  {
+    "id": "article_length_12000_12500",
+    "label": "Articles with length between 12000 and 12500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 12000,
+      "max": 12500
+    }
+  },
+  {
+    "id": "ref_count_20_30",
+    "label": "Articles with 20\u201330 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 20,
+      "max": 30
+    }
+  },
+  {
+    "id": "pageviews_50000_100000",
+    "label": "Articles with pageviews between 50000 and 100000 in the last month",
+    "type": "pageviews",
+    "method": "pageviews",
+    "fetchFunction": "getArticlesByPageviews",
+    "parameters": {
+      "min": 50000,
+      "max": 100000
+    }
+  },
+  {
+    "id": "ref_count_80_90",
+    "label": "Articles with 80\u201390 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 80,
+      "max": 90
+    }
+  },
+  {
+    "id": "article_length_12500_13000",
+    "label": "Articles with length between 12500 and 13000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 12500,
+      "max": 13000
+    }
+  },
+  {
+    "id": "article_length_18500_19000",
+    "label": "Articles with length between 18500 and 19000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 18500,
+      "max": 19000
+    }
+  },
+  {
+    "id": "ref_count_50_60",
+    "label": "Articles with 50\u201360 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 50,
+      "max": 60
+    }
+  },
+  {
+    "id": "article_length_47000_47500",
+    "label": "Articles with length between 47000 and 47500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 47000,
+      "max": 47500
+    }
+  },
+  {
+    "id": "article_length_17500_18000",
+    "label": "Articles with length between 17500 and 18000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 17500,
+      "max": 18000
+    }
+  },
+  {
+    "id": "lang_count_41_46",
+    "label": "Articles available in 41\u201346 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 41,
+      "max": 46
+    }
+  },
+  {
+    "id": "article_length_38000_38500",
+    "label": "Articles with length between 38000 and 38500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 38000,
+      "max": 38500
+    }
+  },
+  {
+    "id": "article_length_28000_28500",
+    "label": "Articles with length between 28000 and 28500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 28000,
+      "max": 28500
+    }
+  },
+  {
+    "id": "article_length_30500_31000",
+    "label": "Articles with length between 30500 and 31000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 30500,
+      "max": 31000
+    }
+  },
+  {
+    "id": "pageviews_500000_1000000",
+    "label": "Articles with pageviews between 500000 and 1000000 in the last month",
+    "type": "pageviews",
+    "method": "pageviews",
+    "fetchFunction": "getArticlesByPageviews",
+    "parameters": {
+      "min": 500000,
+      "max": 1000000
+    }
+  },
+  {
+    "id": "article_length_27000_27500",
+    "label": "Articles with length between 27000 and 27500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 27000,
+      "max": 27500
+    }
+  },
+  {
+    "id": "article_length_29500_30000",
+    "label": "Articles with length between 29500 and 30000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 29500,
+      "max": 30000
+    }
+  },
+  {
+    "id": "article_length_19000_19500",
+    "label": "Articles with length between 19000 and 19500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 19000,
+      "max": 19500
+    }
+  },
+  {
+    "id": "article_length_53500_54000",
+    "label": "Articles with length between 53500 and 54000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 53500,
+      "max": 54000
+    }
+  },
+  {
+    "id": "article_length_45000_45500",
+    "label": "Articles with length between 45000 and 45500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 45000,
+      "max": 45500
+    }
+  },
+  {
+    "id": "lang_count_91_96",
+    "label": "Articles available in 91\u201396 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 91,
+      "max": 96
+    }
+  },
+  {
+    "id": "article_length_58500_59000",
+    "label": "Articles with length between 58500 and 59000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 58500,
+      "max": 59000
+    }
+  },
+  {
+    "id": "title_word_count_3",
+    "label": "Articles with exactly 3 words in the title",
+    "type": "title_word_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByTitleLength",
+    "parameters": {
+      "words": 3
+    }
+  },
+  {
+    "id": "title_word_count_1",
+    "label": "Articles with exactly 1 words in the title",
+    "type": "title_word_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByTitleLength",
+    "parameters": {
+      "words": 1
+    }
+  },
+  {
+    "id": "article_length_7000_7500",
+    "label": "Articles with length between 7000 and 7500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 7000,
+      "max": 7500
+    }
+  },
+  {
+    "id": "article_length_5500_6000",
+    "label": "Articles with length between 5500 and 6000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 5500,
+      "max": 6000
+    }
+  },
+  {
+    "id": "creation_year_2020",
+    "label": "Articles created in the year 2020",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2020
+    }
+  },
+  {
+    "id": "article_length_45500_46000",
+    "label": "Articles with length between 45500 and 46000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 45500,
+      "max": 46000
+    }
+  },
+  {
+    "id": "article_length_14500_15000",
+    "label": "Articles with length between 14500 and 15000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 14500,
+      "max": 15000
+    }
+  },
+  {
+    "id": "article_length_35000_35500",
+    "label": "Articles with length between 35000 and 35500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 35000,
+      "max": 35500
+    }
+  },
+  {
+    "id": "article_length_26000_26500",
+    "label": "Articles with length between 26000 and 26500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 26000,
+      "max": 26500
+    }
+  },
+  {
+    "id": "article_length_28500_29000",
+    "label": "Articles with length between 28500 and 29000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 28500,
+      "max": 29000
+    }
+  },
+  {
+    "id": "article_length_6000_6500",
+    "label": "Articles with length between 6000 and 6500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 6000,
+      "max": 6500
+    }
+  },
+  {
+    "id": "article_length_20500_21000",
+    "label": "Articles with length between 20500 and 21000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 20500,
+      "max": 21000
+    }
+  },
+  {
+    "id": "lang_count_1_6",
+    "label": "Articles available in 1\u20136 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 1,
+      "max": 6
+    }
+  },
+  {
+    "id": "article_length_8000_8500",
+    "label": "Articles with length between 8000 and 8500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 8000,
+      "max": 8500
+    }
+  },
+  {
+    "id": "category_count_40_45",
+    "label": "Articles with 40\u201345 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 40,
+      "max": 45
+    }
+  },
+  {
+    "id": "image_count_18_20",
+    "label": "Articles with 18\u201320 images",
+    "type": "image_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByImageCount",
+    "parameters": {
+      "min": 18,
+      "max": 20
+    }
+  },
+  {
+    "id": "creation_year_2004",
+    "label": "Articles created in the year 2004",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2004
+    }
+  },
+  {
+    "id": "article_length_55000_55500",
+    "label": "Articles with length between 55000 and 55500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 55000,
+      "max": 55500
+    }
+  },
+  {
+    "id": "article_length_22000_22500",
+    "label": "Articles with length between 22000 and 22500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 22000,
+      "max": 22500
+    }
+  },
+  {
+    "id": "article_length_25500_26000",
+    "label": "Articles with length between 25500 and 26000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 25500,
+      "max": 26000
+    }
+  },
+  {
+    "id": "article_length_56500_57000",
+    "label": "Articles with length between 56500 and 57000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 56500,
+      "max": 57000
+    }
+  },
+  {
+    "id": "article_length_17000_17500",
+    "label": "Articles with length between 17000 and 17500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 17000,
+      "max": 17500
+    }
+  },
+  {
+    "id": "article_length_44000_44500",
+    "label": "Articles with length between 44000 and 44500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 44000,
+      "max": 44500
+    }
+  },
+  {
+    "id": "article_length_34500_35000",
+    "label": "Articles with length between 34500 and 35000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 34500,
+      "max": 35000
+    }
+  },
+  {
+    "id": "pageviews_10000_20000",
+    "label": "Articles with pageviews between 10000 and 20000 in the last month",
+    "type": "pageviews",
+    "method": "pageviews",
+    "fetchFunction": "getArticlesByPageviews",
+    "parameters": {
+      "min": 10000,
+      "max": 20000
+    }
+  },
+  {
+    "id": "article_length_36500_37000",
+    "label": "Articles with length between 36500 and 37000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 36500,
+      "max": 37000
+    }
+  },
+  {
+    "id": "article_length_31500_32000",
+    "label": "Articles with length between 31500 and 32000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 31500,
+      "max": 32000
+    }
+  },
+  {
+    "id": "article_length_51000_51500",
+    "label": "Articles with length between 51000 and 51500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 51000,
+      "max": 51500
+    }
+  },
+  {
+    "id": "category_count_20_25",
+    "label": "Articles with 20\u201325 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 20,
+      "max": 25
+    }
+  },
+  {
+    "id": "article_length_24500_25000",
+    "label": "Articles with length between 24500 and 25000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 24500,
+      "max": 25000
+    }
+  },
+  {
+    "id": "article_length_43500_44000",
+    "label": "Articles with length between 43500 and 44000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 43500,
+      "max": 44000
+    }
+  },
+  {
+    "id": "article_length_13000_13500",
+    "label": "Articles with length between 13000 and 13500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 13000,
+      "max": 13500
+    }
+  },
+  {
+    "id": "category_count_45_50",
+    "label": "Articles with 45\u201350 categories",
+    "type": "category_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCategoryCount",
+    "parameters": {
+      "min": 45,
+      "max": 50
+    }
+  },
+  {
+    "id": "article_length_18000_18500",
+    "label": "Articles with length between 18000 and 18500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 18000,
+      "max": 18500
+    }
+  },
+  {
+    "id": "article_length_51500_52000",
+    "label": "Articles with length between 51500 and 52000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 51500,
+      "max": 52000
+    }
+  },
+  {
+    "id": "creation_year_2021",
+    "label": "Articles created in the year 2021",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2021
+    }
+  },
+  {
+    "id": "pageviews_1000_2000",
+    "label": "Articles with pageviews between 1000 and 2000 in the last month",
+    "type": "pageviews",
+    "method": "pageviews",
+    "fetchFunction": "getArticlesByPageviews",
+    "parameters": {
+      "min": 1000,
+      "max": 2000
+    }
+  },
+  {
+    "id": "creation_year_2012",
+    "label": "Articles created in the year 2012",
+    "type": "creation_year",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByCreationDate",
+    "parameters": {
+      "year": 2012
+    }
+  },
+  {
+    "id": "lang_count_16_21",
+    "label": "Articles available in 16\u201321 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 16,
+      "max": 21
+    }
+  },
+  {
+    "id": "article_length_52000_52500",
+    "label": "Articles with length between 52000 and 52500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 52000,
+      "max": 52500
+    }
+  },
+  {
+    "id": "article_length_32000_32500",
+    "label": "Articles with length between 32000 and 32500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 32000,
+      "max": 32500
+    }
+  },
+  {
+    "id": "article_length_36000_36500",
+    "label": "Articles with length between 36000 and 36500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 36000,
+      "max": 36500
+    }
+  },
+  {
+    "id": "article_length_53000_53500",
+    "label": "Articles with length between 53000 and 53500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 53000,
+      "max": 53500
+    }
+  },
+  {
+    "id": "article_length_55500_56000",
+    "label": "Articles with length between 55500 and 56000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 55500,
+      "max": 56000
+    }
+  },
+  {
+    "id": "article_length_3000_3500",
+    "label": "Articles with length between 3000 and 3500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 3000,
+      "max": 3500
+    }
+  },
+  {
+    "id": "ref_count_90_100",
+    "label": "Articles with 90\u2013100 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 90,
+      "max": 100
+    }
+  },
+  {
+    "id": "article_length_20000_20500",
+    "label": "Articles with length between 20000 and 20500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 20000,
+      "max": 20500
+    }
+  },
+  {
+    "id": "article_length_0_500",
+    "label": "Articles with length between 0 and 500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 0,
+      "max": 500
+    }
+  },
+  {
+    "id": "article_length_14000_14500",
+    "label": "Articles with length between 14000 and 14500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 14000,
+      "max": 14500
+    }
+  },
+  {
+    "id": "lang_count_71_76",
+    "label": "Articles available in 71\u201376 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 71,
+      "max": 76
+    }
+  },
+  {
+    "id": "article_length_4500_5000",
+    "label": "Articles with length between 4500 and 5000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 4500,
+      "max": 5000
+    }
+  },
+  {
+    "id": "article_length_8500_9000",
+    "label": "Articles with length between 8500 and 9000 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 8500,
+      "max": 9000
+    }
+  },
+  {
+    "id": "title_word_count_6",
+    "label": "Articles with exactly 6 words in the title",
+    "type": "title_word_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByTitleLength",
+    "parameters": {
+      "words": 6
+    }
+  },
+  {
+    "id": "ref_count_40_50",
+    "label": "Articles with 40\u201350 references",
+    "type": "ref_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByReferenceCount",
+    "parameters": {
+      "min": 40,
+      "max": 50
+    }
+  },
+  {
+    "id": "lang_count_11_16",
+    "label": "Articles available in 11\u201316 languages",
+    "type": "lang_count",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLangCount",
+    "parameters": {
+      "min": 11,
+      "max": 16
+    }
+  },
+  {
+    "id": "article_length_54000_54500",
+    "label": "Articles with length between 54000 and 54500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 54000,
+      "max": 54500
+    }
+  },
+  {
+    "id": "article_length_59000_59500",
+    "label": "Articles with length between 59000 and 59500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 59000,
+      "max": 59500
+    }
+  },
+  {
+    "id": "article_length_25000_25500",
+    "label": "Articles with length between 25000 and 25500 characters",
+    "type": "article_length",
+    "method": "wikipedia",
+    "fetchFunction": "getArticlesByLength",
+    "parameters": {
+      "min": 25000,
+      "max": 25500
+    }
+  }
+]
